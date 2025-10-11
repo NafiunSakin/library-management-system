@@ -50,7 +50,7 @@ const Profile = () => {
       },
       error: (err) => {
         console.log(err);
-        return "Something went wrong while updaing image";
+        return "Something went wrong while updating image";
       },
     });
   };

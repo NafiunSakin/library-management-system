@@ -1,7 +1,7 @@
 import "./home.scss";
 import { Link } from "react-router-dom";
 
-import principalImage from "../../assets/principal.jpg";
+import principalImage from "../../assets/Sir.jpg";
 import bookImage from "../../assets/book1.jpg";
 import { FaAtlas, FaBook, FaLayerGroup, FaUser } from "react-icons/fa";
 import { CustomSlider, Loader, Stars } from "../../components";
@@ -66,7 +66,7 @@ const Home = () => {
             state-of-the-art Information Resource Center which fulfills
             ever-evolving needs of our academic clientele. We are dedicated to
             support the curriculum and educational mission of the college. The
-            aim of the GGC Library is to deliver the best print, digital and
+            aim of the ICE Library is to deliver the best print, digital and
             online information resources and reference services to support your
             teaching, learning, and research activities. We also provide
             conducive environment and wonderful spaces for research, study and

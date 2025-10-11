@@ -14,7 +14,7 @@ const Footer = () => {
           </div>
           <p style={{ marginTop: "8px", lineHeight: "1.5rem" }}>
             Gateway to knowledge, discovery, and lifelong learning for all ICE
-            students, faculty, and staff.: A welcoming and inclusive space for
+            students, faculty, and staff. A welcoming and inclusive space for
             all learners to come together and learn.
           </p>
         </div>
@@ -35,7 +35,7 @@ const Footer = () => {
         </div>
 
         <div className="box3">
-          <h4>OTHER USEFULL LINKS</h4>
+          <h4>OTHER USEFUL LINKS</h4>
           <Link to="/" className="text__color">
             Books
           </Link>
