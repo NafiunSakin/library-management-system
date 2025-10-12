@@ -1,10 +1,10 @@
 import jsonwebtoken from "jsonwebtoken";
 import { ACCESS_TOKEN_SECRET, FORGET_PASSWORD_TOKEN_SECRET, REFRESH_TOKEN_SECRET } from "../config/index.js";
 import RefreshTokenModel from "../models/refresh-token-model.js";
-
+console.log(ACCESS_TOKEN_SECRET)
 class TokenService {
     async genrateTokens(payload){
-        const accessToken = jsonwebtoken.sign(payload,ACCESS_TOKEN_SECRET,{expiresIn:'5m'});
+        const accessToken = jsonwebtoken.sign(payload,ACCESS_TOKEN_SECRET,{expiresIn:'1d'});
         const refreshToken = jsonwebtoken.sign(payload,REFRESH_TOKEN_SECRET,{expiresIn:'1y'});
         return {accessToken,refreshToken};
     }
@@ -26,6 +26,7 @@ class TokenService {
     }
 
     async verifyAccessToken(token){
+        console.log({token})
         return  jsonwebtoken.verify(token,ACCESS_TOKEN_SECRET);
     }
 
