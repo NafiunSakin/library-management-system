@@ -57,7 +57,7 @@ class StudentController {
                     Username/Email: ${req.body.email}
                     Default Password: ${password}
                     You can change your password by login into the system by using above credentials.
-                    Thank you for using GGC Library Management System.
+                    Thank you for using ICE Library Management System.
                     `,
       });
     } catch (error) {
